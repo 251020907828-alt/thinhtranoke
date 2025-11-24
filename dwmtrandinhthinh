@@ -1,0 +1,367 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "8255ce9a-ce05-4a5e-b0a1-820c4650faeb",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "1000\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = 1000\n",
+    "\n",
+    "print(x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "92d59997-69b1-4676-bf8e-e2f70a874aff",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "4177.248169415656\n"
+     ]
+    }
+   ],
+   "source": [
+    "savings = 1000\n",
+    "factor   = 1.1\n",
+    "result = savings * factor ** 15\n",
+    "print (result)\n",
+    "\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "e0f29772-0436-4ace-a125-2db80dd4b56a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "desc = 'Data Science'\n",
+    "profitable = True\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "f9493130-8a06-4992-bda8-4ef2b6f968dc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'int'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "print(type(a))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "f689f97c-a5bb-43e9-8aaf-5550f3c96e40",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'int'>\n",
+      "<class 'float'>\n",
+      "<class 'str'>\n",
+      "<class 'bool'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(type(savings))\n",
+    "print(type(factor))\n",
+    "print(type(desc))\n",
+    "print(type(profitable))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "f6830e3f-1602-430b-b5bd-10c7d6d437f9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'float'>\n",
+      "Data ScienceData Science\n"
+     ]
+    }
+   ],
+   "source": [
+    "savings = 1000\n",
+    "factor = 1.10\n",
+    "desc = \"Data Science\"\n",
+    "year1 = savings * factor\n",
+    "print(type(year1))\n",
+    "doubledesc = desc * 2\n",
+    "print(doubledesc)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "57d58f55-b1f3-47b9-9fae-c66f70c45b71",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Tôi gửi ngân hàng $1000, sau 15 năm, bây giờ tôi đã có $4177.248169415656. Tuyệt vời!\n"
+     ]
+    }
+   ],
+   "source": [
+    "savings = 1000\n",
+    "result = 1000 * 1.10 ** 15\n",
+    "print(\"Tôi gửi ngân hàng $\" + str(savings) + \", sau 15 năm, bây giờ tôi đã có $\" + str(result) + \". Tuyệt vời!\")\n",
+    "pi_string = \"3.1415926\"\n",
+    "pi_float = float(pi_string)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "0385e2ed-33e1-4dc9-bdc1-2953885995bc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[11.25, 18.0, 20.0, 10.75, 9.5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "hall = 11.25\n",
+    "kit = 18.0\n",
+    "liv = 20.0\n",
+    "bed = 10.75\n",
+    "bath = 9.50\n",
+    "areas = [hall, kit, liv, bed, bath]\n",
+    "print(areas)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "82a063f0-8bfb-4b29-9e99-e87c4b2db824",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[11.25, 18.0, 'living room', 20.0, 10.75, 'bathroom', 9.5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "hall = 11.25\n",
+    "kit = 18.0\n",
+    "liv = 20.0\n",
+    "bed = 10.75\n",
+    "bath = 9.50\n",
+    "areas = [hall, kit, \"living room\", liv, bed, \"bathroom\", bath]\n",
+    "print(areas)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "b90b5aaf-08bd-46e3-b983-9558d5342aae",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[['hallway', 11.25], ['kitchen', 18.0], ['living room', 20.0]]\n",
+      "<class 'list'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "hall = 11.25\n",
+    "kit = 18.0\n",
+    "liv = 20.0\n",
+    "bed = 10.75\n",
+    "bath = 9.50\n",
+    "house = [[\"hallway\", hall],\n",
+    "         [\"kitchen\", kit],\n",
+    "         [\"living room\", liv]]\n",
+    "print(house)\n",
+    "print(type(house))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "1a23a200-e54e-479f-875e-9f7e6507d0c1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "11.25\n",
+      "9.5\n",
+      "20.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+    "print(areas[1])\n",
+    "print(areas[-1])\n",
+    "print(areas[5])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "61bc1007-0c69-4bcb-a03a-2ddb821c711d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "28.75\n"
+     ]
+    }
+   ],
+   "source": [
+    "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+    "eat_sleep_area = areas[3] + areas[-3] \n",
+    "print(eat_sleep_area)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "d60c70bb-2ac4-4f18-98c4-5ae75ba89f7c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['hallway', 11.25, 'kitchen', 18.0, 'living room', 20.0]\n",
+      "['bedroom', 10.75, 'bathroom']\n"
+     ]
+    }
+   ],
+   "source": [
+    "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+    "downstairs = areas[0:6]\n",
+    "upstairs = areas[6:-1]\n",
+    "print(downstairs)\n",
+    "print(upstairs)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "e30ed9b5-aec8-450f-9caf-b380cb72161b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['hallway', 11.25, 'kitchen', 18.0, 'living room', 20.0]\n",
+      "['bedroom', 10.75, 'bathroom', 9.5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+    "downstairs = areas[:6]\n",
+    "upstairs = areas[6:]\n",
+    "print(downstairs)\n",
+    "print(upstairs)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "ceeace7e-aab7-44c2-b9b1-f5ccffa22b41",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "['g', 'h']"
+      ]
+     },
+     "execution_count": 15,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "x = [[\"a\", \"b\", \"c\"],\n",
+    "     [\"d\", \"e\", \"f\"],\n",
+    "     [\"g\", \"h\", \"i\"]]\n",
+    "x[2][0]\n",
+    "x[2][:2]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d6514fc6-5e75-460a-877b-f6b73de5a46f",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.11.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
